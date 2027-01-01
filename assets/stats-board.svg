@@ -85,36 +85,41 @@
     <circle cx="250" cy="24" r="3.5" fill="#FFD700"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
     <text x="18" y="56" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" letter-spacing="1.5" fill="#FFF8DC">COMMITS / YEAR</text>
     <line x1="18" y1="70" x2="252" y2="70" stroke="#FFD700" stroke-opacity=".18"/>
-    <rect x="22.5" y="92" width="30.0" height="150.0" rx="3" fill="#FFD700" fill-opacity="1.00">
+    <rect x="22.0" y="92" width="25.4" height="150.0" rx="3" fill="#FFD700" fill-opacity="1.00">
       <animate attributeName="height" values="0;0;150.0" keyTimes="0;0.4667;1" dur="1.5s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/><animate attributeName="y" values="242;242;92.0" keyTimes="0;0.4667;1" dur="1.5s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/>
     </rect>
-    <text x="37.5" y="86" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">281</text>
-    <text x="37.5" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'21</text>
-    <rect x="61.5" y="193.42348754448398" width="30.0" height="48.6" rx="3" fill="#FFD700" fill-opacity="0.56">
+    <text x="34.7" y="86" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">281</text>
+    <text x="34.7" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'21</text>
+    <rect x="55.4" y="193.42348754448398" width="25.4" height="48.6" rx="3" fill="#FFD700" fill-opacity="0.56">
       <animate attributeName="height" values="0;0;48.6" keyTimes="0;0.4937;1" dur="1.58s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/><animate attributeName="y" values="242;242;193.4" keyTimes="0;0.4937;1" dur="1.58s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/>
     </rect>
-    <text x="76.5" y="187.42348754448398" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">91</text>
-    <text x="76.5" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'22</text>
-    <rect x="100.5" y="171.0035587188612" width="30.0" height="71.0" rx="3" fill="#FFD700" fill-opacity="0.66">
+    <text x="68.1" y="187.42348754448398" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">91</text>
+    <text x="68.1" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'22</text>
+    <rect x="88.9" y="171.0035587188612" width="25.4" height="71.0" rx="3" fill="#FFD700" fill-opacity="0.66">
       <animate attributeName="height" values="0;0;71.0" keyTimes="0;0.5181;1" dur="1.66s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/><animate attributeName="y" values="242;242;171.0" keyTimes="0;0.5181;1" dur="1.66s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/>
     </rect>
-    <text x="115.5" y="165.0035587188612" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">133</text>
-    <text x="115.5" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'23</text>
-    <rect x="139.5" y="195.02491103202846" width="30.0" height="47.0" rx="3" fill="#FFD700" fill-opacity="0.55">
+    <text x="101.6" y="165.0035587188612" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">133</text>
+    <text x="101.6" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'23</text>
+    <rect x="122.3" y="195.02491103202846" width="25.4" height="47.0" rx="3" fill="#FFD700" fill-opacity="0.55">
       <animate attributeName="height" values="0;0;47.0" keyTimes="0;0.5402;1" dur="1.74s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/><animate attributeName="y" values="242;242;195.0" keyTimes="0;0.5402;1" dur="1.74s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/>
     </rect>
-    <text x="154.5" y="189.02491103202846" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">88</text>
-    <text x="154.5" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'24</text>
-    <rect x="178.5" y="197.16014234875445" width="30.0" height="44.8" rx="3" fill="#FFD700" fill-opacity="0.54">
+    <text x="135.0" y="189.02491103202846" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">88</text>
+    <text x="135.0" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'24</text>
+    <rect x="155.7" y="197.16014234875445" width="25.4" height="44.8" rx="3" fill="#FFD700" fill-opacity="0.54">
       <animate attributeName="height" values="0;0;44.8" keyTimes="0;0.5604;1" dur="1.82s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/><animate attributeName="y" values="242;242;197.2" keyTimes="0;0.5604;1" dur="1.82s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/>
     </rect>
-    <text x="193.5" y="191.16014234875445" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">84</text>
-    <text x="193.5" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'25</text>
-    <rect x="217.5" y="236.66192170818505" width="30.0" height="5.3" rx="3" fill="#FFD700" fill-opacity="0.37">
+    <text x="168.4" y="191.16014234875445" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">84</text>
+    <text x="168.4" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'25</text>
+    <rect x="189.1" y="236.66192170818505" width="25.4" height="5.3" rx="3" fill="#FFD700" fill-opacity="0.37">
       <animate attributeName="height" values="0;0;5.3" keyTimes="0;0.5789;1" dur="1.9s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/><animate attributeName="y" values="242;242;236.7" keyTimes="0;0.5789;1" dur="1.9s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/>
     </rect>
-    <text x="232.5" y="230.66192170818505" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">10</text>
-    <text x="232.5" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'26</text><text x="18" y="276" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">peak ▸ <tspan fill="#FFD700">2021</tspan></text></g>
+    <text x="201.9" y="230.66192170818505" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">10</text>
+    <text x="201.9" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'26</text>
+    <rect x="222.6" y="240" width="25.4" height="2.0" rx="3" fill="#FFD700" fill-opacity="0.35">
+      <animate attributeName="height" values="0;0;2.0" keyTimes="0;0.5960;1" dur="1.98s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/><animate attributeName="y" values="242;242;240.0" keyTimes="0;0.5960;1" dur="1.98s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/>
+    </rect>
+    <text x="235.3" y="234" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#FFF8DC">0</text>
+    <text x="235.3" y="258" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">'27</text><text x="18" y="276" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">peak ▸ <tspan fill="#FFD700">2021</tspan></text></g>
   <g transform="translate(895 24)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4783;1" dur="1.15s" fill="freeze"/>
     <rect width="270" height="292" rx="10" fill="#0c0d12" fill-opacity=".85" stroke="#FFD700" stroke-opacity=".2"/>
     <rect x="0" y="0" width="270" height="2" fill="#FFD700"><animate attributeName="width" values="0;0;270" keyTimes="0;0.3846;1" dur="1.95s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1"/></rect>
@@ -139,5 +144,5 @@
     <text x="30" y="252" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.5" fill="#8A7A3A">REPOS</text>
     <rect x="138" y="208" width="112" height="52" rx="6" fill="#FFD700" fill-opacity=".04" stroke="#FFD700" stroke-opacity=".12"/>
     <text x="150" y="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#FFD700">11</text>
-    <text x="150" y="252" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.5" fill="#8A7A3A">FOLLOWERS</text><text x="18" y="276" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">sync ▸ <tspan fill="#FFD700">2026-12-31</tspan></text></g>
+    <text x="150" y="252" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.5" fill="#8A7A3A">FOLLOWERS</text><text x="18" y="276" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="10" fill="#8A7A3A">sync ▸ <tspan fill="#FFD700">2027-01-01</tspan></text></g>
 </svg>
